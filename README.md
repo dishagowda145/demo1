@@ -4,3 +4,4 @@ git-d-get
 git-admin
 git-origin
 git-ask
+git-push
