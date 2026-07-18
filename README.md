@@ -5,3 +5,4 @@ git-admin
 git-origin
 git-ask
 git-push
+git-add
