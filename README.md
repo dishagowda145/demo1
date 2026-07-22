@@ -6,3 +6,4 @@ git-origin
 git-ask
 git-push
 git-add
+git-commit
