@@ -7,3 +7,4 @@ git-ask
 git-push
 git-add
 git-commit
+git-origin
